@@ -4,11 +4,12 @@
 ## Koodikatlekmat
 Koodikatkelmille eli snippeteille on oma merkintä, jota ei löydy painikkeista. Se tehdään kolmella ´-merkillä.'
 
-## python ika = 18
+``` python ika = 18
 if ika > 18:
     print("Olet aikuinen. Voit äänestää.")
 else:
     print("Et voi äänestää.")
+```
 
 
 
@@ -45,6 +46,13 @@ asterisk | tähti | `*`-merkki
 > :warning: Guthubin markdown ei tue ylä ja alanindeksejä normaalia tavalla, vaan joudumme käyttämään **html**-tageja niiden tekemiseen.
 
 ## Ala- ja yläindeksit
-Indeksiin tulevat kirjaimet ja numerot vaativat html-tagien käyttämistä. Yläindeksi (superscript) saadaan aikaiseksi `<sup> indeksi </sup>`avulla.  Alaindeksi taas tehdään `<sub>` merkinnällä.
+Indeksiin tulevat kirjaimet ja numerot vaativat html-tagien käyttämistä. Yläindeksi (superscript) saadaan aikaiseksi `<sup> indeksi </sup>`avulla.  Alaindeksi taas tehdään `<sub>` indeksi </sub>` merkinnällä.
+
+Esimerkiski neilömetri on `m<sup>2>/sup>` tai veden kemiallinen kaava H<sib>2</sub>0
+
+
+
+![image](https://github.com/user-attachments/assets/1b8236f5-3784-4cb0-85cd-d957af9a9d8d)
+
 
 
