@@ -34,5 +34,17 @@ Tick | Accent equ | `´`-merkki
 Slash | Kauttaviiva | `/`
 Back slash | Kenoviiva | `\`-merkki
 
+## Harjoitukset1
+Selvitä, minkä nimisiä ovat erilaiset sulkeet (bracket) ja tee niistä taulukko, johon tulee 3 saraketta: Nimi suomeksi, Nimi englanniksi ja symboli ja näppäinkomento. Näppäinkomento koodina (harmaalla pohjalla).
+| Englanti | Suomi | Käyttötarkoitus |
+|---|---|---|
+Brackets | Sulkeet | `()`-merkki
+ampersand | ampersandi | `&`-merkki
+asterisk | tähti | `*`-merkki
+
+> :warning: Guthubin markdown ei tue ylä ja alanindeksejä normaalia tavalla, vaan joudumme käyttämään **html**-tageja niiden tekemiseen.
+
+## Ala- ja yläindeksit
+Indeksiin tulevat kirjaimet ja numerot vaativat html-tagien käyttämistä. Yläindeksi (superscript) saadaan aikaiseksi `<sup> indeksi </sup>`avulla.  Alaindeksi taas tehdään `<sub>` merkinnällä.
 
 
